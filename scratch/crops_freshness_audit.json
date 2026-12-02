@@ -1,0 +1,66 @@
+{
+  "Tomato": {
+    "crop": "Tomato",
+    "commodity_id": 78,
+    "state": "Karnataka",
+    "state_id": 29,
+    "total_records": 639,
+    "distinct_dates": 639,
+    "earliest_date": "2024-01-01",
+    "latest_date": "2025-10-30",
+    "has_2024": true,
+    "count_2024": 343,
+    "has_2025": true,
+    "count_2025": 296,
+    "has_2026": false,
+    "valid_price_ratio": "639/639",
+    "elapsed": 30.93,
+    "status": 200
+  },
+  "Potato": {
+    "crop": "Potato",
+    "commodity_id": 24,
+    "state": "Uttar Pradesh",
+    "state_id": 9,
+    "total_records": 656,
+    "distinct_dates": 656,
+    "earliest_date": "2024-01-01",
+    "latest_date": "2025-10-30",
+    "has_2024": true,
+    "count_2024": 353,
+    "has_2025": true,
+    "count_2025": 303,
+    "has_2026": false,
+    "valid_price_ratio": "656/656",
+    "elapsed": 30.5,
+    "status": 200
+  },
+  "Maize": {
+    "crop": "Maize",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Wheat": {
+    "crop": "Wheat",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Rice": {
+    "crop": "Rice",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Cotton": {
+    "crop": "Cotton",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Apple": {
+    "crop": "Apple",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Grapes": {
+    "crop": "Grapes",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Capsicum": {
+    "crop": "Capsicum",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+}

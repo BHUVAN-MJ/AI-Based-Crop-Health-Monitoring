@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-11-02T14:10:18.871002Z",
+  "crops_evaluated": 9,
+  "split_method": "Strict Chronological (80% Train, 20% Test)",
+  "metrics_summary": {
+    "naive_baseline_mae": 73.11,
+    "forecast_model_mae": 28.86,
+    "naive_baseline_rmse": 80.57,
+    "forecast_model_rmse": 32.01,
+    "forecast_model_mape_pct": 1.0,
+    "selected_model": "Ridge Regression",
+    "status": "Ridge Regression validated and superior to Naive Baseline"
+  },
+  "per_series_details": {
+    "Apple (Shimla APMC)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 24.5,
+        "rmse": 27.780388766178202,
+        "mape": 0.3230918137619105
+      },
+      "moving_average": {
+        "mae": 35.0,
+        "rmse": 37.36977388210959,
+        "mape": 0.46168779283302225
+      },
+      "ridge": {
+        "mae": 13.063580559259067,
+        "rmse": 15.991245841397378,
+        "mape": 0.17223565510107663
+      }
+    },
+    "Bell Pepper (Pune APMC Market)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 24.5,
+        "rmse": 27.780388766178202,
+        "mape": 0.7462771550525799
+      },
+      "moving_average": {
+        "mae": 35.0,
+        "rmse": 37.36977388210959,
+        "mape": 1.06679509750128
+      },
+      "ridge": {
+        "mae": 13.063580559259382,
+        "rmse": 15.991245841397696,
+        "mape": 0.3977109923617558
+      }
+    },
+    "Corn (Maize) (Davangere APMC)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 123.84615384615384,
+        "rmse": 134.42183888502183,
+        "mape": 4.664657084672634
+      },
+      "moving_average": {
+        "mae": 132.41758241758228,
+        "rmse": 142.3579189229133,
+        "mape": 4.990218870382343
+      },
+      "ridge": {
+        "mae": 44.387259142164005,
+        "rmse": 48.31818524150761,
+        "mape": 1.6736760433068751
+      }
+    },
+    "Cotton (Rajkot APMC)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 24.5,
+        "rmse": 27.780388766178202,
+        "mape": 0.355950361882566
+      },
+      "moving_average": {
+        "mae": 35.0,
+        "rmse": 37.36977388210959,
+        "mape": 0.5086559768866138
+      },
+      "ridge": {
+        "mae": 13.063580559259067,
+        "rmse": 15.991245841397378,
+        "mape": 0.18974768050393334
+      }
+    },
+    "Grape (Nashik APMC)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 24.5,
+        "rmse": 27.780388766178202,
+        "mape": 0.5345874555666171
+      },
+      "moving_average": {
+        "mae": 35.0,
+        "rmse": 37.36977388210959,
+        "mape": 0.7640473768489526
+      },
+      "ridge": {
+        "mae": 13.063580559259067,
+        "rmse": 15.991245841397378,
+        "mape": 0.2849384528127857
+      }
+    },
+    "Potato (Agra Mandi)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 87.6923076923077,
+        "rmse": 97.97958971132712,
+        "mape": 4.875614605928012
+      },
+      "moving_average": {
+        "mae": 101.97802197802191,
+        "rmse": 110.94852922931223,
+        "mape": 5.679709157019064
+      },
+      "ridge": {
+        "mae": 20.224016901138018,
+        "rmse": 24.9396007420191,
+        "mape": 1.1199117909977376
+      }
+    },
+    "Rice (Paddy) (Shimoga APMC)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 123.84615384615384,
+        "rmse": 134.42183888502183,
+        "mape": 4.001336402395934
+      },
+      "moving_average": {
+        "mae": 135.2747252747254,
+        "rmse": 145.01935127733125,
+        "mape": 4.373244057979876
+      },
+      "ridge": {
+        "mae": 40.953295094016575,
+        "rmse": 44.28399387880112,
+        "mape": 1.3255394489348693
+      }
+    },
+    "Tomato (Kolar APMC Mandi)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 108.46153846153847,
+        "rmse": 121.43374261774956,
+        "mape": 4.212184569131453
+      },
+      "moving_average": {
+        "mae": 132.74725274725267,
+        "rmse": 143.5412192809196,
+        "mape": 5.165576174708011
+      },
+      "ridge": {
+        "mae": 62.500078670069904,
+        "rmse": 63.86966955523734,
+        "mape": 2.4481958547723783
+      }
+    },
+    "Wheat (Khanna Mandi)": {
+      "train_samples": 50,
+      "test_samples": 13,
+      "naive": {
+        "mae": 116.15384615384616,
+        "rmse": 125.72864553351519,
+        "mape": 3.9570257451639272
+      },
+      "moving_average": {
+        "mae": 121.86813186813194,
+        "rmse": 131.0260199211948,
+        "mape": 4.153031815071758
+      },
+      "ridge": {
+        "mae": 39.46418369645908,
+        "rmse": 42.72258078969357,
+        "mape": 1.3464032500416148
+      }
+    }
+  }
+}

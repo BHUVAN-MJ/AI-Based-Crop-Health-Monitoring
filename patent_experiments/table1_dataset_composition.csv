@@ -1,0 +1,11 @@
+Attribute,Value
+"Dataset Split","PlantVillage Leakage-Filtered Test Split (Clean)"
+"Total Official Test Images","10709"
+"Physical Leaf Leakage Images Excluded","243"
+"Independent Clean Test Images","10466"
+"Total Supported Crop Botanical Taxa","14"
+"Total Output Diagnostic Classes","38"
+"Image Resolution & Channels","160 x 160 x 3 (RGB)"
+"Normalization Pipeline","Pipeline A: (x / 127.5) - 1.0 ([-1.0, 1.0])"
+"Model Architecture","MobileNetV2 (Pre-trained + Fine-tuned)"
+"Parameter Count","2,306,662"

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-11-02T18:21:08.585997+00:00",
+  "source": "AGMARKNET (Directorate of Marketing & Inspection, Govt. of India) / data.gov.in",
+  "resource_id": "9ef84268-d588-465a-a308-a864a43d0070",
+  "total_actual_records": 3050,
+  "crops_count": 9,
+  "markets_count": 1410,
+  "varieties_count": 150,
+  "distinct_dates_count": 1,
+  "date_range": {
+    "start": "2026-11-02",
+    "end": "2026-11-02"
+  },
+  "evaluation_methodology": {
+    "split_method": "Strict Chronological Rolling Windows (min 14 train points, 5 evaluation windows)",
+    "horizons_evaluated": [
+      "Day 3",
+      "Day 7",
+      "Day 10"
+    ],
+    "lookahead_prevention": "Strictly chronological with zero future data leakage",
+    "cross_sectional_note": "Current data.gov.in resource 9ef84268-d588-465a-a308-a864a43d0070 publishes a national daily snapshot across mandis. Consecutive multi-day time-series forecasting requires accumulation of daily snapshots over time. No synthetic intermediate dates were fabricated."
+  },
+  "metrics_summary": {
+    "naive_baseline_mae": null,
+    "forecast_model_mae": null,
+    "naive_baseline_rmse": null,
+    "forecast_model_rmse": null,
+    "forecast_model_mape_pct": null,
+    "selected_model": "Naive Baseline",
+    "status": "Insufficient chronological history to validate forecast models (requires >= 28 distinct dates with >= 5 rolling evaluation windows per horizon). Current data represents a single-day snapshot across mandis. No metrics fabricated."
+  },
+  "per_series_details": {}
+}

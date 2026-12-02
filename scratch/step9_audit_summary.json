@@ -1,0 +1,483 @@
+{
+  "cross_module_workflows": {
+    "disease_to_treatment": {
+      "normalized_severities": {
+        "Minimal": "Early",
+        "Low": "Early",
+        "Moderate": "Moderate",
+        "Severe": "Severe",
+        "Healthy": "Healthy",
+        "UNKNOWN_STAGE": "Moderate"
+      },
+      "early_blight_early_withheld": false,
+      "early_blight_mod_withheld": false,
+      "healthy_crop_sections": [
+        "organic_biocontrol",
+        "chemical_intervention",
+        "preventive_cultural",
+        "safety_precautions",
+        "application_guide"
+      ]
+    },
+    "weather_to_risk": {
+      "has_current": true,
+      "daily_count": 1,
+      "disease_risk_overall": "Moderate"
+    },
+    "market_to_advisory": {
+      "districts_count": 10,
+      "status": null,
+      "forecast_status": "insufficient_history",
+      "advisory": null
+    },
+    "location_to_stores": {
+      "stores_count": 5,
+      "first_store": "Green Agrotech Fertilizer & Pesticide Center",
+      "first_store_dist": 3.61
+    }
+  },
+  "multi_farmer_security": {
+    "farmer1_scans": 15,
+    "farmer2_scans": 9,
+    "idor_protection_effective": true,
+    "consultation_isolation_status": 403,
+    "session_revocation_status": 401,
+    "csrf_block_status": 403,
+    "csrf_allow_status": 200
+  },
+  "database_integrity": {
+    "tables_count": 18,
+    "tables": {
+      "account_init_tokens": {
+        "row_count": 0,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 1,
+        "indices": 1,
+        "columns": [
+          "id",
+          "user_id",
+          "token_hash",
+          "expires_at",
+          "used",
+          "created_at"
+        ]
+      },
+      "agriculture_stores": {
+        "row_count": 240,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "name",
+          "store_type",
+          "address",
+          "latitude",
+          "longitude",
+          "phone",
+          "distance_km",
+          "verified",
+          "rating",
+          "created_at"
+        ]
+      },
+      "alerts": {
+        "row_count": 1089,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "user_id",
+          "alert_type",
+          "title",
+          "message",
+          "is_read",
+          "severity",
+          "created_at"
+        ]
+      },
+      "crops": {
+        "row_count": 9,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 1,
+        "columns": [
+          "id",
+          "name",
+          "scientific_name",
+          "category",
+          "kannada_name",
+          "hindi_name",
+          "optimal_temp_min",
+          "optimal_temp_max",
+          "optimal_humidity_min",
+          "optimal_humidity_max",
+          "description",
+          "created_at"
+        ]
+      },
+      "disease_history": {
+        "row_count": 0,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "disease_scan_id",
+          "treatment_applied",
+          "followup_notes",
+          "recovery_status",
+          "recorded_at"
+        ]
+      },
+      "disease_risk": {
+        "row_count": 0,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "crop_name",
+          "disease_name",
+          "risk_level",
+          "risk_score",
+          "factors",
+          "prevention_advice",
+          "valid_from",
+          "valid_until"
+        ]
+      },
+      "disease_scans": {
+        "row_count": 168,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "user_id",
+          "field_id",
+          "grid_id",
+          "crop_name",
+          "crop_identified_confidence",
+          "disease_name",
+          "disease_confidence",
+          "severity_level",
+          "affected_area_percent",
+          "leaf_image_path",
+          "segmentation_mask_path",
+          "scan_source",
+          "created_at"
+        ]
+      },
+      "expert_messages": {
+        "row_count": 72,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "request_id",
+          "sender_id",
+          "sender_type",
+          "message",
+          "sent_at"
+        ]
+      },
+      "expert_requests": {
+        "row_count": 25,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "user_id",
+          "disease_scan_id",
+          "field_analysis_id",
+          "crop_name",
+          "issue_title",
+          "description",
+          "status",
+          "assigned_expert_id",
+          "created_at",
+          "updated_at"
+        ]
+      },
+      "field_analysis": {
+        "row_count": 343,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "satellite_image_id",
+          "field_id",
+          "mean_ndvi",
+          "min_ndvi",
+          "max_ndvi",
+          "vegetation_index_type",
+          "overall_health_score",
+          "healthy_area_percent",
+          "moderate_stress_percent",
+          "high_stress_percent",
+          "status_summary",
+          "analysis_date"
+        ]
+      },
+      "field_grid": {
+        "row_count": 5488,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "field_analysis_id",
+          "grid_code",
+          "row_idx",
+          "col_idx",
+          "latitude",
+          "longitude",
+          "mean_ndvi",
+          "stress_level",
+          "action_recommendation",
+          "inspected"
+        ]
+      },
+      "fields": {
+        "row_count": 0,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "user_id",
+          "field_name",
+          "crop_id",
+          "area_acres",
+          "latitude",
+          "longitude",
+          "boundary_geojson",
+          "soil_type",
+          "sowing_date",
+          "created_at"
+        ]
+      },
+      "market_predictions": {
+        "row_count": 2069,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "crop_name",
+          "market_name",
+          "prediction_date",
+          "current_price",
+          "day_3_predicted_price",
+          "day_7_predicted_price",
+          "day_10_predicted_price",
+          "recommendation",
+          "confidence_score",
+          "factors_summary",
+          "created_at"
+        ]
+      },
+      "market_prices": {
+        "row_count": 3050,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 1,
+        "columns": [
+          "id",
+          "crop_name",
+          "market_name",
+          "state_name",
+          "min_price",
+          "max_price",
+          "modal_price",
+          "price_date",
+          "unit",
+          "created_at",
+          "district_name",
+          "variety",
+          "source_url",
+          "resource_id",
+          "retrieval_timestamp",
+          "data_provenance"
+        ]
+      },
+      "satellite_images": {
+        "row_count": 343,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "field_id",
+          "provider",
+          "acquisition_date",
+          "latitude",
+          "longitude",
+          "cloud_coverage_percent",
+          "image_url",
+          "thumbnail_url",
+          "resolution_meters",
+          "spectral_bands",
+          "status",
+          "source_reference",
+          "created_at"
+        ]
+      },
+      "treatment_recommendations": {
+        "row_count": 2912,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "crop_name",
+          "disease_name",
+          "severity_level",
+          "organic_treatment",
+          "chemical_treatment",
+          "preventive_measures",
+          "safety_precautions",
+          "application_schedule",
+          "kannada_treatment",
+          "hindi_treatment",
+          "created_at"
+        ]
+      },
+      "users": {
+        "row_count": 2,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 2,
+        "columns": [
+          "id",
+          "name",
+          "email",
+          "phone",
+          "password_hash",
+          "role",
+          "preferred_language",
+          "location_name",
+          "latitude",
+          "longitude",
+          "created_at",
+          "updated_at",
+          "session_version"
+        ]
+      },
+      "weather_records": {
+        "row_count": 215,
+        "primary_key": [
+          "id"
+        ],
+        "foreign_keys": 0,
+        "indices": 0,
+        "columns": [
+          "id",
+          "latitude",
+          "longitude",
+          "temperature",
+          "humidity",
+          "rainfall",
+          "wind_speed",
+          "condition_text",
+          "forecast_data",
+          "recorded_at"
+        ]
+      }
+    },
+    "fk_violations": 0,
+    "duplicate_phones": 0,
+    "duplicate_emails": 0,
+    "orphan_scans": 0,
+    "orphan_expert_requests": 1,
+    "orphan_expert_messages": 0
+  },
+  "frontend_backend": {
+    "total_dom_ids": 262,
+    "referenced_js_ids": 217,
+    "missing_dom_ids": [
+      "dash-location-name"
+    ],
+    "api_endpoints_called": [
+      "/api/camera/detect",
+      "/api/expert/reply",
+      "/api/expert/request",
+      "/api/history",
+      "/api/satellite/analyze",
+      "/api/satellite/sentinel2/analyze",
+      "/api/scan/save",
+      "/api/user/init-password",
+      "/api/user/login",
+      "/api/user/logout",
+      "/api/user/profile",
+      "/api/user/profile/update",
+      "/api/user/register",
+      "https://ipwho.is/"
+    ]
+  },
+  "external_service_failures": {},
+  "scientific_contracts": {
+    "distinct_market_dates": 1,
+    "forecast_status": "insufficient_history",
+    "satellite_rgb_proxy_acknowledged": true,
+    "early_stage_chemical_withheld": false,
+    "moderate_stage_chemical_permitted": true
+  },
+  "security_regression": {
+    "ssrf_scheme_sanitization": {
+      "javascript_blocked": true,
+      "data_blocked": true,
+      "file_blocked": true,
+      "https_allowed": true
+    },
+    "services_redirect_protection": {
+      "weather_risk_service.py": true,
+      "store_service.py": true,
+      "satellite_service.py": true,
+      "sentinel2_service.py": true
+    },
+    "raw_fstring_queries": 0,
+    "session_version_enforced": true,
+    "csrf_enforced": true,
+    "raw_exception_disclosures": 0
+  }
+}

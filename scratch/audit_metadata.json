@@ -1,0 +1,147 @@
+{
+  "commodities_count": 453,
+  "states_count": 36,
+  "districts_count": 640,
+  "matched_crops": {
+    "Wheat": [
+      {
+        "commodity_id": 1,
+        "commodity_name": "Wheat"
+      },
+      {
+        "commodity_id": 287,
+        "commodity_name": "Wheat Atta"
+      }
+    ],
+    "Paddy": [
+      {
+        "commodity_id": 2,
+        "commodity_name": "Paddy(Dhan)(Common)"
+      },
+      {
+        "commodity_id": 414,
+        "commodity_name": "Paddy(Dhan)(Basmati)"
+      }
+    ],
+    "Rice": [
+      {
+        "commodity_id": 3,
+        "commodity_name": "Rice"
+      },
+      {
+        "commodity_id": 262,
+        "commodity_name": "Beaten Rice"
+      },
+      {
+        "commodity_id": 293,
+        "commodity_name": "Broken Rice"
+      }
+    ],
+    "Maize": [
+      {
+        "commodity_id": 4,
+        "commodity_name": "Maize"
+      }
+    ],
+    "Cotton": [
+      {
+        "commodity_id": 15,
+        "commodity_name": "Cotton"
+      },
+      {
+        "commodity_id": 99,
+        "commodity_name": "Cotton Seed"
+      }
+    ],
+    "Apple": [
+      {
+        "commodity_id": 17,
+        "commodity_name": "Apple"
+      },
+      {
+        "commodity_id": 21,
+        "commodity_name": "Pineapple"
+      },
+      {
+        "commodity_id": 352,
+        "commodity_name": "Custard Apple (Sharifa)"
+      },
+      {
+        "commodity_id": 496,
+        "commodity_name": "Water Apple"
+      },
+      {
+        "commodity_id": 499,
+        "commodity_name": "Wood Apple"
+      }
+    ],
+    "Grapes": [
+      {
+        "commodity_id": 22,
+        "commodity_name": "Grapes"
+      },
+      {
+        "commodity_id": 278,
+        "commodity_name": "Dry Grapes"
+      }
+    ],
+    "Potato": [
+      {
+        "commodity_id": 24,
+        "commodity_name": "Potato"
+      },
+      {
+        "commodity_id": 152,
+        "commodity_name": "Sweet Potato"
+      }
+    ],
+    "Tomato": [
+      {
+        "commodity_id": 78,
+        "commodity_name": "Tomato"
+      }
+    ],
+    "Capsicum": [
+      {
+        "commodity_id": 88,
+        "commodity_name": "Chilly Capsicum"
+      },
+      {
+        "commodity_id": 164,
+        "commodity_name": "Capsicum"
+      }
+    ]
+  },
+  "karnataka_districts": {
+    "555": "Belgaum",
+    "556": "Bagalkot",
+    "557": "Bijapur",
+    "558": "Bidar",
+    "559": "Raichur",
+    "560": "Koppal",
+    "561": "Gadag",
+    "562": "Dharwad",
+    "563": "Uttara Kannada",
+    "564": "Haveri",
+    "565": "Bellary",
+    "566": "Chitradurga",
+    "567": "Davanagere",
+    "568": "Shimoga",
+    "569": "Udupi",
+    "570": "Chikmagalur",
+    "571": "Tumkur",
+    "572": "Bangalore",
+    "573": "Mandya",
+    "574": "Hassan",
+    "575": "Dakshina Kannada",
+    "576": "Kodagu",
+    "577": "Mysore",
+    "578": "Chamarajanagar",
+    "579": "Gulbarga",
+    "580": "Yadgir",
+    "581": "Kolar",
+    "582": "Chikkaballapura",
+    "583": "Bangalore Rural",
+    "584": "Ramanagara"
+  }
+}

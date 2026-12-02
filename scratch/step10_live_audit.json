@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-11-05T10:21:23.689053+00:00",
+  "audit_results": {
+    "credentials": {
+      "DATA_GOV_IN_API_KEY": {
+        "configured": true,
+        "is_empty": true,
+        "accessible": true,
+        "status": "CONFIGURED BUT EMPTY"
+      },
+      "COPERNICUS_CDSE_CLIENT_ID / SENTINEL_HUB_CLIENT_ID": {
+        "configured": true,
+        "is_empty": true,
+        "accessible": true,
+        "status": "CONFIGURED BUT EMPTY"
+      },
+      "COPERNICUS_CDSE_CLIENT_SECRET / SENTINEL_HUB_CLIENT_SECRET": {
+        "configured": true,
+        "is_empty": true,
+        "accessible": true,
+        "status": "CONFIGURED BUT EMPTY"
+      },
+      "OPENWEATHERMAP_API_KEY": {
+        "configured": true,
+        "is_empty": true,
+        "accessible": true,
+        "status": "CONFIGURED BUT EMPTY"
+      },
+      "GOOGLE_MAPS_API_KEY": {
+        "configured": true,
+        "is_empty": true,
+        "accessible": true,
+        "status": "CONFIGURED BUT EMPTY"
+      }
+    },
+    "open_meteo": {
+      "request_url": "https://api.open-meteo.com/v1/forecast",
+      "request_time": "2026-11-05T10:21:23.689181+00:00",
+      "classification": "LIVE PASS",
+      "http_status": 200,
+      "error": null,
+      "fields_present": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "weather_code"
+      ],
+      "temp": 23.5,
+      "humidity": 82,
+      "latitude": 13.110721,
+      "longitude": 77.62295,
+      "app_integration_status": "SUCCESS",
+      "used_fallback": false
+    },
+    "agmarknet": {
+      "classification": "BLOCKED \u2013 CREDENTIALS MISSING",
+      "http_status": null,
+      "details": "DATA_GOV_IN_API_KEY is not configured or is empty in .env. Live calls safely suppressed to protect against auth failure."
+    },
+    "sentinel2": {
+      "classification": "BLOCKED \u2013 CREDENTIALS NOT CONFIGURED",
+      "http_status": null,
+      "details": "Copernicus CDSE OAuth2 credentials (COPERNICUS_CDSE_CLIENT_ID / COPERNICUS_CDSE_CLIENT_SECRET) are not configured in .env.",
+      "app_handles_missing_credentials_safely": true
+    },
+    "esri": {
+      "request_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/17/60730/93784",
+      "request_time": "2026-11-05T10:21:26.397225+00:00",
+      "classification": "LIVE PASS",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes_received": 23686,
+      "app_integration_status": "SUCCESS",
+      "used_synthetic_fallback": false
+    },
+    "nominatim": {
+      "request_url": "https://nominatim.openstreetmap.org/reverse",
+      "request_time": "2026-11-05T10:21:29.280216+00:00",
+      "classification": "LIVE PASS",
+      "http_status": 200,
+      "display_name": "Nyayanga Badavane, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India"
+    },
+    "overpass": {
+      "request_url": "https://overpass-api.de/api/interpreter",
+      "request_time": "2026-11-05T10:21:30.211054+00:00",
+      "classification": "BLOCKED \u2013 NETWORK UNAVAILABLE",
+      "http_status": null,
+      "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=10)",
+      "stores_found": 5,
+      "source_breakdown": {
+        "verified_db": 5,
+        "osm": 0
+      }
+    }
+  }
+}

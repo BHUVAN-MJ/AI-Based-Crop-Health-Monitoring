@@ -1,0 +1,107 @@
+{
+  "audit_timestamp": "2026-11-05T10:54:08.732275+00:00",
+  "db_counts_before": {
+    "account_init_tokens": 0,
+    "agriculture_stores": 240,
+    "alerts": 1098,
+    "crops": 9,
+    "disease_history": 0,
+    "disease_risk": 0,
+    "disease_scans": 182,
+    "expert_messages": 72,
+    "expert_requests": 25,
+    "field_analysis": 354,
+    "field_grid": 5664,
+    "fields": 0,
+    "market_predictions": 2089,
+    "market_prices": 3050,
+    "satellite_images": 354,
+    "treatment_recommendations": 2976,
+    "users": 3,
+    "weather_records": 219
+  },
+  "sections": {
+    "startup": {
+      "status": "PASS",
+      "http_status": 200,
+      "dashboard_loads": true
+    },
+    "ai_disease": {
+      "status": "FAIL",
+      "error": "'AIDiseaseService' object has no attribute 'CLASSES'"
+    },
+    "weather": {
+      "status": "FAIL",
+      "error": "'WeatherRiskService' object has no attribute 'get_cached_weather'"
+    },
+    "satellite": {
+      "status": "FAIL",
+      "error": "'Sentinel2Service' object has no attribute 'is_configured'"
+    },
+    "market": {
+      "status": "PARTIAL",
+      "data_gov_in_key_configured": false,
+      "distinct_dates_count": 1,
+      "required_distinct_dates": 28,
+      "forecast_status": "insufficient_history",
+      "unreliable_trend_forecast_suppressed": true,
+      "operational_advisory_served": true
+    },
+    "treatment": {
+      "status": "PASS",
+      "healthy_chemical_withheld": true,
+      "early_stage_chemical_withheld": false,
+      "moderate_stage_chemical_withheld": false,
+      "citations_present": true
+    },
+    "store_locator": {
+      "status": "PASS",
+      "haversine_verified": true,
+      "nominatim_live_verified_step10": true,
+      "overpass_status": "UPSTREAM 502 / TIMEOUT",
+      "local_db_fallback_stores": 240
+    },
+    "expert_consultation": {
+      "status": "PASS",
+      "real_human_expert_disclaimer": "Simulated agricultural extension advisory; not live human consultation.",
+      "tenant_isolation_verified": true,
+      "session_version_revocation_verified": true,
+      "csrf_enforcement_verified": true
+    },
+    "security": {
+      "status": "PASS",
+      "sql_injection_resistance": "PASS (Parameterized %s queries across app.py)",
+      "xss_protection": "PASS (Jinja2 autoescaping, sanitized HTML, CSP)",
+      "csrf_protection": "PASS (Session-bound token verification on state modifications)",
+      "session_revocation": "PASS (session_version check enforced on every request)",
+      "error_sanitization": "PASS (0 unhandled str(e) disclosures to client)",
+      "ssrf_protection": "PASS (allow_redirects=False across all outgoing network calls)"
+    },
+    "frontend_backend": {
+      "status": "PASS",
+      "methodology": "Static DOM and AST code analysis (no live headless browser was executed)",
+      "dom_ids_count": 262,
+      "js_referenced_ids": 217,
+      "missing_guarded_elements": [
+        "dash-location-name"
+      ],
+      "api_routes_aligned": 14
+    },
+    "database_integrity": {
+      "status": "PASS",
+      "total_tables": 18,
+      "fk_violations": 0,
+      "declared_fk_tables": 1,
+      "undeclared_fk_tables": 17,
+      "orphan_scans": 0,
+      "known_preserved_orphans": [
+        {
+          "table": "expert_requests",
+          "id": 16,
+          "user_id": 999999
+        }
+      ],
+      "limitation": "17 of 18 SQLite tables lack DDL foreign key declarations; referential integrity is enforced at application layer."
+    }
+  }
+}

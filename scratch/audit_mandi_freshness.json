@@ -1,0 +1,41 @@
+[
+  {
+    "test": "mandi_wheat_punjab_1588",
+    "result": {
+      "status": 200,
+      "elapsed": 14.81,
+      "message": "No data exists",
+      "records": [],
+      "error": null
+    },
+    "count": 0
+  },
+  {
+    "crop": "Tomato",
+    "2025_count": 174,
+    "2026_count": 0,
+    "msg_2025": "Data exists",
+    "msg_2026": null
+  },
+  {
+    "crop": "Wheat",
+    "2025_count": 66,
+    "2026_count": 0,
+    "msg_2025": "Data exists",
+    "msg_2026": null
+  },
+  {
+    "crop": "Potato",
+    "2025_count": 181,
+    "2026_count": 0,
+    "msg_2025": "Data exists",
+    "msg_2026": null
+  },
+  {
+    "crop": "Rice",
+    "2025_count": 149,
+    "2026_count": 0,
+    "msg_2025": "Data exists",
+    "msg_2026": null
+  }
+]
